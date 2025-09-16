@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain_groq
+langchain_community
+langchain_core
+python-dotenv
+faiss-cpu
+langchain-ollama
+pypdf
+langchain-huggingface
+sentence-transformers
+pymupdf
